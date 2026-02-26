@@ -4662,7 +4662,11 @@ def upsample_nearest(input, size=None, scale_factor=None):  # noqa: F811
         "Use `nn.functional.interpolate` instead.",
         stacklevel=2,
     )
+<<<<<<< HEAD
     return interpolate(input, size, scale_factor, mode="bicubic", align_corners=True)
+=======
+    return interpolate(input, size, scale_factor, mode="bilinear",align_corners=True)
+>>>>>>> merge-conflict
 
 
 if upsample_nearest.__doc__:
