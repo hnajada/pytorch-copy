@@ -4662,7 +4662,7 @@ def upsample_nearest(input, size=None, scale_factor=None):  # noqa: F811
         "Use `nn.functional.interpolate` instead.",
         stacklevel=2,
     )
-    return interpolate(input, size, scale_factor, mode="nearest")
+    return interpolate(input, size, scale_factor, mode="bilinear")
 
 
 if upsample_nearest.__doc__:
